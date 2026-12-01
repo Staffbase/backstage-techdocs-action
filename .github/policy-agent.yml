@@ -1,0 +1,9 @@
+# Configuration of the github-policy-agent, read from the default branch.
+# Changes to this file always need a human code owner approval.
+# Docs: https://github.com/Staffbase/github-policy-agent/blob/main/docs/index.md
+approval_gate:
+  enabled: true
+  human_only:
+    - /.github/
+    - /AGENTS.md
+    - /CLAUDE.md
